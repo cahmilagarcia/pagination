@@ -1,4 +1,5 @@
 import fastify from "fastify";
+import { listPageController } from "./controllers/listPageController.js";
 
 const server = fastify({
   logger: true,
@@ -7,6 +8,8 @@ const server = fastify({
 server.get("/health", (request, reply) => {
   return reply.send("ok");
 });
+
+server.get("/list", listPageController);
 
 server.listen({
   port: 3000,

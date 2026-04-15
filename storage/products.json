@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567801",
+    "name": "Wireless Noise-Cancelling Headphones",
+    "description": "Over-ear headphones with active noise cancellation, 30-hour battery life, and premium sound quality.",
+    "price": 249.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567802",
+    "name": "Mechanical Keyboard",
+    "description": "TKL mechanical keyboard with Cherry MX switches, RGB backlight, and aluminum frame.",
+    "price": 129.95
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567803",
+    "name": "4K Webcam",
+    "description": "Ultra HD webcam with auto-focus, built-in microphone, and wide-angle lens for video calls.",
+    "price": 89.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567804",
+    "name": "Ergonomic Office Chair",
+    "description": "Fully adjustable mesh chair with lumbar support, armrests, and breathable fabric.",
+    "price": 399.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567805",
+    "name": "Standing Desk",
+    "description": "Electric height-adjustable standing desk with memory presets and anti-collision system.",
+    "price": 549.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567806",
+    "name": "USB-C Hub 10-in-1",
+    "description": "Multi-port hub with HDMI 4K, USB-A, USB-C PD, SD card reader, and Ethernet.",
+    "price": 59.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567807",
+    "name": "27-inch Monitor",
+    "description": "QHD IPS display with 165Hz refresh rate, 1ms response time, and HDR support.",
+    "price": 379.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567808",
+    "name": "Portable SSD 1TB",
+    "description": "Ultra-fast portable solid-state drive with USB 3.2 Gen 2 and rugged aluminum casing.",
+    "price": 109.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567809",
+    "name": "Wireless Mouse",
+    "description": "Ergonomic wireless mouse with silent clicks, 6 buttons, and 18-month battery life.",
+    "price": 39.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567810",
+    "name": "Smart LED Desk Lamp",
+    "description": "Touch-controlled LED lamp with adjustable color temperature, USB charging port, and timer.",
+    "price": 49.95
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567811",
+    "name": "Laptop Stand Aluminium",
+    "description": "Adjustable aluminium laptop stand compatible with all laptops, foldable and portable.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567812",
+    "name": "Noise-Cancelling Earbuds",
+    "description": "True wireless earbuds with ANC, 8-hour playtime, IPX5 water resistance, and fast charging.",
+    "price": 149.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567813",
+    "name": "Smart Thermostat",
+    "description": "Wi-Fi enabled thermostat with learning algorithms, app control, and energy usage reports.",
+    "price": 179.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567814",
+    "name": "Robot Vacuum Cleaner",
+    "description": "Smart robot vacuum with LiDAR mapping, auto-empty base, and multi-floor cleaning.",
+    "price": 449.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567815",
+    "name": "Air Purifier",
+    "description": "HEPA air purifier covering 500 sq ft with real-time air quality display and whisper mode.",
+    "price": 219.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567816",
+    "name": "Coffee Grinder",
+    "description": "Conical burr coffee grinder with 40 grind settings, stainless steel burrs, and timer.",
+    "price": 89.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567817",
+    "name": "Espresso Machine",
+    "description": "Semi-automatic espresso machine with 15-bar pump, built-in grinder, and steam wand.",
+    "price": 599.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567818",
+    "name": "Electric Kettle",
+    "description": "Temperature-controlled electric kettle with gooseneck spout, keep-warm function, and 1L capacity.",
+    "price": 59.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567819",
+    "name": "Blender High Performance",
+    "description": "1200W blender with 6 blades, BPA-free jar, preset programs, and self-cleaning mode.",
+    "price": 129.95
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567820",
+    "name": "Instant Pot 7-in-1",
+    "description": "Multi-use pressure cooker with slow cook, rice, steam, sauté, and yogurt functions.",
+    "price": 99.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567821",
+    "name": "Air Fryer XL",
+    "description": "5.8-quart digital air fryer with 8 presets, dishwasher-safe basket, and rapid air technology.",
+    "price": 89.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567822",
+    "name": "Cast Iron Skillet",
+    "description": "Pre-seasoned 12-inch cast iron skillet compatible with all cooktops including induction.",
+    "price": 44.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567823",
+    "name": "Chef's Knife 8-inch",
+    "description": "High-carbon stainless steel chef's knife with full tang, ergonomic handle, and razor-sharp edge.",
+    "price": 79.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567824",
+    "name": "Cutting Board Bamboo",
+    "description": "Large bamboo cutting board with juice grooves, non-slip feet, and antimicrobial surface.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567825",
+    "name": "Digital Kitchen Scale",
+    "description": "Precision kitchen scale with 0.1g accuracy, tare function, and 11 lb capacity.",
+    "price": 19.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567826",
+    "name": "Yoga Mat Premium",
+    "description": "6mm thick non-slip yoga mat with alignment lines, carrying strap, and eco-friendly TPE material.",
+    "price": 54.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567827",
+    "name": "Resistance Bands Set",
+    "description": "Set of 5 resistance bands with different tension levels, handles, and door anchor.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567828",
+    "name": "Adjustable Dumbbells 50lb",
+    "description": "Space-saving adjustable dumbbell set from 5 to 50 lbs with quick-release dial system.",
+    "price": 299.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567829",
+    "name": "Foam Roller",
+    "description": "High-density EVA foam roller for muscle recovery, trigger point therapy, and myofascial release.",
+    "price": 24.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567830",
+    "name": "Smart Jump Rope",
+    "description": "Digital jump rope with calorie counter, jump tracker, and adjustable length for all heights.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567831",
+    "name": "Pull-up Bar Doorway",
+    "description": "No-screw doorway pull-up bar with foam grips, supporting up to 300 lbs.",
+    "price": 39.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567832",
+    "name": "Running Shoes Men",
+    "description": "Lightweight responsive running shoes with mesh upper, cushioned midsole, and rubber outsole.",
+    "price": 119.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567833",
+    "name": "Running Shoes Women",
+    "description": "Breathable women's running shoes with arch support, gel cushioning, and reflective details.",
+    "price": 109.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567834",
+    "name": "Smartwatch Fitness Tracker",
+    "description": "Smartwatch with heart rate monitor, GPS, sleep tracking, and 7-day battery life.",
+    "price": 199.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567835",
+    "name": "Protein Powder Whey",
+    "description": "25g protein per serving whey isolate powder in chocolate flavor, 30 servings per bag.",
+    "price": 49.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567836",
+    "name": "Stainless Steel Water Bottle",
+    "description": "32oz insulated water bottle keeping drinks cold 24h or hot 12h with leak-proof lid.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567837",
+    "name": "Backpack Hiking 50L",
+    "description": "Waterproof 50L hiking backpack with hip belt, rain cover, hydration system compatibility.",
+    "price": 129.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567838",
+    "name": "Tent 2-Person Ultralight",
+    "description": "Ultralight 2-person camping tent with double-wall construction, weighing only 2.3 lbs.",
+    "price": 189.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567839",
+    "name": "Sleeping Bag 0°C",
+    "description": "Mummy-style sleeping bag rated to 0°C with water-resistant shell and compression sack.",
+    "price": 99.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567840",
+    "name": "Headlamp Rechargeable",
+    "description": "350-lumen rechargeable headlamp with red light mode, IPX6 waterproof, and runtime of 8h.",
+    "price": 39.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567841",
+    "name": "Trekking Poles Collapsible",
+    "description": "Lightweight aluminium trekking poles with cork grips, quick-lock system, and carrying bag.",
+    "price": 59.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567842",
+    "name": "Portable Power Bank 20000mAh",
+    "description": "20000mAh power bank with 65W USB-C PD, dual USB-A ports, and LED battery indicator.",
+    "price": 49.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567843",
+    "name": "Solar Panel Charger",
+    "description": "18W foldable solar panel charger with dual USB ports and IPX4 splash-resistance.",
+    "price": 69.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567844",
+    "name": "Drone Camera 4K",
+    "description": "Foldable 4K camera drone with 3-axis gimbal, 30-min flight time, and obstacle avoidance.",
+    "price": 799.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567845",
+    "name": "Action Camera Waterproof",
+    "description": "4K60fps action camera with waterproof housing, wide-angle lens, and image stabilization.",
+    "price": 299.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567846",
+    "name": "Mirrorless Camera 24MP",
+    "description": "24MP APS-C mirrorless camera with in-body stabilization, 4K video, and weather sealing.",
+    "price": 1299.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567847",
+    "name": "Camera Tripod Carbon",
+    "description": "Carbon fibre travel tripod with ball head, max height 165cm, and 8kg load capacity.",
+    "price": 149.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567848",
+    "name": "LED Ring Light 18-inch",
+    "description": "18-inch bi-color LED ring light with tripod stand, phone holder, and remote control.",
+    "price": 79.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567849",
+    "name": "Microphone Condenser USB",
+    "description": "USB condenser microphone with cardioid pattern, built-in pop filter, and headphone monitoring.",
+    "price": 99.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567850",
+    "name": "Audio Interface 2-in/2-out",
+    "description": "24-bit/192kHz audio interface with two combo XLR/TRS inputs and ultra-low latency.",
+    "price": 159.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567851",
+    "name": "Studio Monitor Speakers",
+    "description": "5-inch bi-amplified studio monitors with flat frequency response and 70W total power.",
+    "price": 349.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567852",
+    "name": "MIDI Controller 25-key",
+    "description": "Compact 25-key MIDI keyboard with velocity-sensitive keys, pads, and knobs.",
+    "price": 99.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567853",
+    "name": "Graphic Tablet Large",
+    "description": "10x6 inch active area drawing tablet with 8192 levels of pressure and tilt recognition.",
+    "price": 229.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567854",
+    "name": "Drawing Monitor 13-inch",
+    "description": "13-inch pen display with 120% sRGB, 8192 pressure levels, and 60-degree tilt support.",
+    "price": 449.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567855",
+    "name": "3D Printer FDM",
+    "description": "FDM 3D printer with 220x220x250mm build volume, auto-leveling, and resume print function.",
+    "price": 299.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567856",
+    "name": "Filament PLA 1kg",
+    "description": "1kg spool of PLA filament in matte black, 1.75mm diameter, with consistent diameter tolerance.",
+    "price": 22.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567857",
+    "name": "Soldering Iron Kit",
+    "description": "60W adjustable soldering iron kit with digital display, multiple tips, and safety stand.",
+    "price": 39.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567858",
+    "name": "Multimeter Digital",
+    "description": "Auto-ranging digital multimeter measuring voltage, current, resistance, continuity, and diodes.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567859",
+    "name": "Raspberry Pi 5 4GB",
+    "description": "Single-board computer with quad-core 2.4GHz CPU, 4GB RAM, dual HDMI, and USB 3.0.",
+    "price": 60.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567860",
+    "name": "Arduino Starter Kit",
+    "description": "Official Arduino starter kit with Uno board, components, and 15 project tutorials.",
+    "price": 69.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567861",
+    "name": "Smart Plug Wi-Fi",
+    "description": "Wi-Fi smart plug with energy monitoring, voice assistant support, and scheduling app.",
+    "price": 19.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567862",
+    "name": "LED Strip Lights 5m",
+    "description": "RGB+W LED strip with app control, music sync, cuttable design, and adhesive backing.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567863",
+    "name": "Smart Doorbell Camera",
+    "description": "1080p video doorbell with motion detection, two-way audio, night vision, and cloud storage.",
+    "price": 149.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567864",
+    "name": "Security Camera Outdoor",
+    "description": "4MP outdoor security camera with color night vision, AI detection, and weatherproof housing.",
+    "price": 79.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567865",
+    "name": "Smart Lock Fingerprint",
+    "description": "Keyless entry smart lock with fingerprint, PIN, app, and physical key options.",
+    "price": 189.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567866",
+    "name": "Wireless Charger 15W Pad",
+    "description": "15W Qi wireless charging pad compatible with all Qi devices, with LED indicator.",
+    "price": 24.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567867",
+    "name": "GaN Charger 65W USB-C",
+    "description": "Compact 65W GaN charger with 3 ports (USB-C + USB-A) for simultaneous device charging.",
+    "price": 44.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567868",
+    "name": "Cable Management Kit",
+    "description": "Cable organizer kit with velcro ties, cable clips, sleeves, and box for desk management.",
+    "price": 19.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567869",
+    "name": "Monitor Arm Dual",
+    "description": "Full-motion dual monitor arm with gas spring, cable management, and VESA 75/100 compatibility.",
+    "price": 89.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567870",
+    "name": "Privacy Screen Filter",
+    "description": "Anti-glare privacy screen filter for 27-inch monitors with blue light blocking coating.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567871",
+    "name": "Desk Mat XL",
+    "description": "900x400mm extended desk mat with stitched edges, non-slip base, and water-resistant surface.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567872",
+    "name": "Wrist Rest Ergonomic",
+    "description": "Memory foam wrist rest for keyboard and mouse with non-slip base and washable cover.",
+    "price": 22.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567873",
+    "name": "Footrest Under Desk",
+    "description": "Adjustable tilting footrest with massage surface for improved posture and circulation.",
+    "price": 39.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567874",
+    "name": "Blue Light Glasses",
+    "description": "Anti-blue light glasses with clear lenses reducing eye strain from screens. Unisex design.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567875",
+    "name": "Posture Corrector",
+    "description": "Adjustable back brace posture corrector for men and women, breathable and discreet.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567876",
+    "name": "Humidifier Ultrasonic",
+    "description": "2L ultrasonic cool mist humidifier with 360° nozzle, night light, and whisper-quiet operation.",
+    "price": 44.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567877",
+    "name": "White Noise Machine",
+    "description": "Portable sleep sound machine with 30 natural sounds, timer, and compact travel design.",
+    "price": 39.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567878",
+    "name": "Essential Oil Diffuser",
+    "description": "300ml aromatherapy diffuser with 7 LED colors, mist control, and auto-off feature.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567879",
+    "name": "Book Light Rechargeable",
+    "description": "LED rechargeable book light with 3 brightness levels, flexible neck, and USB charging.",
+    "price": 16.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567880",
+    "name": "E-Reader 7-inch",
+    "description": "7-inch e-ink display reader with adjustable warm light, waterproof, and 6-week battery.",
+    "price": 179.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567881",
+    "name": "Tablet 10-inch",
+    "description": "10-inch Android tablet with 2K display, octa-core CPU, 6GB RAM, and 128GB storage.",
+    "price": 249.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567882",
+    "name": "Stylus Pen Active",
+    "description": "Active stylus for tablets with 4096 pressure levels, tilt support, and 10h battery.",
+    "price": 49.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567883",
+    "name": "Tablet Keyboard Case",
+    "description": "Detachable keyboard case for 10-11 inch tablets with trackpad and adjustable stand.",
+    "price": 69.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567884",
+    "name": "Wireless Presenter",
+    "description": "RF wireless presentation clicker with laser pointer, 100m range, and USB receiver.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567885",
+    "name": "Portable Projector",
+    "description": "Mini portable projector with 200 ANSI lumens, HDMI, built-in speaker, and 120-inch max image.",
+    "price": 199.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567886",
+    "name": "HDMI Cable 4K 2m",
+    "description": "Premium 2m HDMI 2.1 cable supporting 8K, 48Gbps bandwidth, and HDR10.",
+    "price": 14.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567887",
+    "name": "KVM Switch 4-Port",
+    "description": "4-port USB KVM switch to control 4 computers with one keyboard, mouse, and monitor.",
+    "price": 69.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567888",
+    "name": "NAS Drive Enclosure",
+    "description": "2-bay NAS enclosure with RAID support, Gigabit Ethernet, and cross-platform compatibility.",
+    "price": 189.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567889",
+    "name": "Network Switch 8-Port",
+    "description": "8-port Gigabit unmanaged switch with fanless design, plug-and-play, and metal housing.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Wi-Fi Router Mesh",
+    "description": "Tri-band mesh Wi-Fi router covering up to 5000 sq ft with Wi-Fi 6 and parental controls.",
+    "price": 299.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567891",
+    "name": "Gaming Controller PC",
+    "description": "Wired USB gamepad with vibration feedback, 6-axis gyroscope, and Windows/Android support.",
+    "price": 49.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567892",
+    "name": "Gaming Headset 7.1",
+    "description": "USB 7.1 surround sound gaming headset with noise-cancelling mic and memory foam earcups.",
+    "price": 79.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567893",
+    "name": "Gaming Mouse 16000 DPI",
+    "description": "Optical gaming mouse with 16000 DPI, 8 programmable buttons, RGB, and braided cable.",
+    "price": 59.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567894",
+    "name": "Gaming Chair Racing Style",
+    "description": "Racing-style gaming chair with reclining back, neck pillow, lumbar support, and armrests.",
+    "price": 299.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567895",
+    "name": "Game Capture Card",
+    "description": "4K60fps HDMI game capture card for PC and consoles with passthrough and live streaming.",
+    "price": 149.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567896",
+    "name": "SSD NVMe 2TB",
+    "description": "PCIe Gen4 NVMe SSD with read speeds up to 7000 MB/s and 2TB capacity for PC upgrades.",
+    "price": 169.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567897",
+    "name": "RAM DDR5 32GB Kit",
+    "description": "32GB (2x16GB) DDR5 5600MHz RAM kit with XMP support and low-profile heatspreader.",
+    "price": 119.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567898",
+    "name": "CPU Cooler 240mm AIO",
+    "description": "All-in-one liquid CPU cooler with 240mm radiator, dual fans, and ARGB pump head.",
+    "price": 89.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567899",
+    "name": "Thermal Paste Premium",
+    "description": "High-performance thermal paste with 13 W/mK conductivity, non-electrically conductive, 4g tube.",
+    "price": 9.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567900",
+    "name": "ATX PC Case Mid-Tower",
+    "description": "Mid-tower ATX case with tempered glass side panel, 3 pre-installed fans, and cable management.",
+    "price": 99.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567901",
+    "name": "UPS Battery Backup 1000VA",
+    "description": "1000VA UPS with 8 outlets, surge protection, LCD display, and automatic voltage regulation.",
+    "price": 139.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567902",
+    "name": "Surge Protector 8-Outlet",
+    "description": "8-outlet surge protector with 2700J protection, USB ports, and flat plug design.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567903",
+    "name": "Extension Cord 3m",
+    "description": "3-meter heavy-duty extension cord with 4 outlets and 3 USB ports, safety shutter.",
+    "price": 19.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567904",
+    "name": "Label Maker Handheld",
+    "description": "Handheld label maker with QWERTY keyboard, 3.5mm tape, multiple fonts, and PC connectivity.",
+    "price": 44.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567905",
+    "name": "Shredder Cross-Cut",
+    "description": "6-sheet cross-cut paper shredder with credit card slot, 4-gallon bin, and thermal protection.",
+    "price": 59.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567906",
+    "name": "Desk Organizer Set",
+    "description": "5-piece bamboo desk organizer set with pencil holder, file tray, and drawer.",
+    "price": 39.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567907",
+    "name": "Whiteboard Magnetic 90x60cm",
+    "description": "Magnetic dry-erase whiteboard with aluminium frame, eraser, and markers included.",
+    "price": 49.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567908",
+    "name": "Sticky Notes Bulk Pack",
+    "description": "Pack of 24 pads of 3x3 inch sticky notes in 12 assorted neon colors, 600 sheets total.",
+    "price": 14.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567909",
+    "name": "Mechanical Pencil 0.5mm",
+    "description": "Premium 0.5mm mechanical pencil with grip zone, twist-out eraser, and 40 lead refills.",
+    "price": 12.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567910",
+    "name": "Planner Weekly Undated",
+    "description": "Undated weekly planner with goal-setting pages, habit tracker, and lay-flat binding.",
+    "price": 22.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567911",
+    "name": "Notebook Dotted A5",
+    "description": "192-page A5 dotted notebook with thick 100gsm paper, bookmark, and elastic closure.",
+    "price": 18.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567912",
+    "name": "Fountain Pen Set",
+    "description": "Stainless steel nib fountain pen set with 10 ink cartridges and converter.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567913",
+    "name": "Ink Cartridge Black 5-Pack",
+    "description": "Compatible black ink cartridges (5-pack) with 600-page yield for home and office printers.",
+    "price": 17.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567914",
+    "name": "All-in-One Printer Scanner",
+    "description": "Colour inkjet all-in-one printer with wireless printing, automatic duplex, and ADF scanner.",
+    "price": 179.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567915",
+    "name": "Laminator A4",
+    "description": "A4 thermal laminator with 2 temperature settings, 3-5 min warm-up, and jam-release lever.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567916",
+    "name": "Badge Holder Retractable",
+    "description": "Heavy-duty retractable badge reel with extra-strong belt clip and 90cm cord.",
+    "price": 9.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567917",
+    "name": "Travel Pillow Memory Foam",
+    "description": "Memory foam travel neck pillow with snap strap, machine-washable cover, and carry bag.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567918",
+    "name": "Luggage Scale Digital",
+    "description": "Portable digital luggage scale with 50kg/110lb capacity and tare function.",
+    "price": 14.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567919",
+    "name": "Packing Cubes Set",
+    "description": "Set of 6 lightweight packing cubes in multiple sizes with double-zipper and mesh top panel.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567920",
+    "name": "Universal Travel Adapter",
+    "description": "All-in-one universal travel adapter with 4 USB ports and works in 200+ countries.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567921",
+    "name": "RFID Blocking Wallet",
+    "description": "Slim bifold RFID-blocking wallet with 8 card slots, cash compartment, and genuine leather.",
+    "price": 39.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567922",
+    "name": "Key Finder Tracker",
+    "description": "Bluetooth key finder with crowd-find network, replaceable battery, and 60m range.",
+    "price": 27.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567923",
+    "name": "Portable Bluetooth Speaker",
+    "description": "360° waterproof portable speaker with 20h playtime, TWS pairing, and built-in mic.",
+    "price": 69.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567924",
+    "name": "Car Phone Mount",
+    "description": "Universal magnetic car phone mount with CD slot and dashboard installation options.",
+    "price": 19.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567925",
+    "name": "Dash Cam Front and Rear",
+    "description": "2K front and 1080p rear dual dash cam with Wi-Fi, GPS, parking mode, and night vision.",
+    "price": 129.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567926",
+    "name": "Tire Inflator Portable",
+    "description": "Cordless portable tire inflator with digital pressure gauge, LED light, and auto shutoff.",
+    "price": 49.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567927",
+    "name": "Jump Starter 2000A",
+    "description": "2000A peak jump starter for 8L gas and 6L diesel engines with USB charging and LED light.",
+    "price": 89.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567928",
+    "name": "Sunglasses Polarized",
+    "description": "Polarized UV400 sunglasses with lightweight frame, impact-resistant lenses, and case.",
+    "price": 49.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567929",
+    "name": "Mechanical Watch Automatic",
+    "description": "Stainless steel automatic mechanical watch with sapphire crystal, date display, and 42mm case.",
+    "price": 189.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567930",
+    "name": "Leather Belt Genuine",
+    "description": "Full-grain leather belt with solid brass buckle in black, available in sizes 30-44.",
+    "price": 44.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567931",
+    "name": "Canvas Tote Bag",
+    "description": "Heavy-duty canvas tote bag with 15-inch laptop compartment and interior zipper pocket.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567932",
+    "name": "Umbrella Windproof",
+    "description": "Compact windproof travel umbrella with Teflon-coated canopy and auto open/close button.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567933",
+    "name": "Portable Scale 0.01g",
+    "description": "Digital precision scale with 0.01g accuracy, 500g capacity, and calibration weights.",
+    "price": 13.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567934",
+    "name": "Measuring Tape 5m",
+    "description": "5m magnetic measuring tape with nylon-coated blade, belt clip, and auto-lock function.",
+    "price": 12.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567935",
+    "name": "Screwdriver Set 60-piece",
+    "description": "60-piece precision screwdriver set with magnetic tips covering all common electronics screws.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567936",
+    "name": "Power Drill Cordless 20V",
+    "description": "20V lithium cordless drill driver with 2-speed, 20 torque settings, and 2 batteries.",
+    "price": 89.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567937",
+    "name": "Level Laser Cross-Line",
+    "description": "Self-leveling cross-line laser level with 20m range, magnetic base, and carry case.",
+    "price": 59.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567938",
+    "name": "Garden Hose 30m",
+    "description": "Expandable 30m garden hose with 10-pattern spray nozzle, no-kink design, and storage bag.",
+    "price": 49.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567939",
+    "name": "Electric Lawn Mower",
+    "description": "Corded electric lawn mower with 1500W motor, 35L grass box, and 3-level height adjustment.",
+    "price": 179.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567940",
+    "name": "Compost Bin 300L",
+    "description": "300-liter outdoor compost bin with sliding door, aeration holes, and UV-stabilized material.",
+    "price": 59.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567941",
+    "name": "Plant Pot Self-Watering",
+    "description": "Self-watering ceramic plant pot with water reservoir, drainage hole, and bamboo tray.",
+    "price": 24.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567942",
+    "name": "Seed Starting Kit",
+    "description": "Indoor seed starting kit with 72-cell tray, humidity dome, heat mat, and grow light.",
+    "price": 44.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567943",
+    "name": "Soil pH Meter",
+    "description": "3-in-1 soil pH, moisture, and light meter with colour-coded scale and no batteries needed.",
+    "price": 14.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567944",
+    "name": "Pruning Shears Professional",
+    "description": "SK5 steel pruning shears with bypass blade, ergonomic grip, and safety lock.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567945",
+    "name": "Bird Feeder Window",
+    "description": "Clear acrylic window bird feeder with 4 suction cups, removable seed tray, and drain holes.",
+    "price": 19.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567946",
+    "name": "Pet Water Fountain 3L",
+    "description": "3L stainless steel pet water fountain with triple filtration, quiet pump, and LED indicator.",
+    "price": 49.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567947",
+    "name": "Dog Harness No-Pull",
+    "description": "No-pull dog harness with front and back D-rings, reflective strips, and quick-release buckles.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567948",
+    "name": "Cat Tree Large",
+    "description": "Multi-level cat tree with sisal scratching posts, plush hammock, and interactive toys.",
+    "price": 89.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567949",
+    "name": "Pet Carrier Airline Approved",
+    "description": "Soft-sided airline-approved pet carrier with mesh ventilation, fleece pad, and pockets.",
+    "price": 54.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567950",
+    "name": "Automatic Pet Feeder",
+    "description": "Automatic pet feeder with 6-meal portions, digital timer, voice recorder, and battery backup.",
+    "price": 69.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567951",
+    "name": "Rechargeable Lint Roller",
+    "description": "USB rechargeable electric lint roller with washable roller head for pet hair and lint.",
+    "price": 22.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567952",
+    "name": "Vacuum Sealer Bags Set",
+    "description": "100-pack vacuum sealer bags in mixed sizes, BPA-free, suitable for all vacuum sealers.",
+    "price": 24.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567953",
+    "name": "Food Storage Containers",
+    "description": "20-piece airtight food storage container set with snap-lock lids, BPA-free, dishwasher-safe.",
+    "price": 39.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567954",
+    "name": "Beeswax Wraps Set",
+    "description": "Reusable beeswax food wraps (3-pack, assorted sizes) replacing plastic cling wrap.",
+    "price": 17.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567955",
+    "name": "Reusable Silicone Bags",
+    "description": "Set of 4 food-grade silicone reusable storage bags in gallon and sandwich sizes.",
+    "price": 19.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567956",
+    "name": "Ice Maker Countertop",
+    "description": "Portable countertop ice maker producing 12kg of bullet ice per day in 6 minutes per cycle.",
+    "price": 129.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567957",
+    "name": "Wine Cooler 12-Bottle",
+    "description": "Compressor wine cooler for 12 bottles with dual zones, vibration-free, and LED display.",
+    "price": 199.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567958",
+    "name": "Cocktail Shaker Set",
+    "description": "Stainless steel cocktail shaker set with strainer, jigger, bar spoon, and muddler.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567959",
+    "name": "Sous Vide Cooker",
+    "description": "1200W sous vide precision cooker with Wi-Fi control, 15L capacity, and touchscreen display.",
+    "price": 149.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567960",
+    "name": "Mandoline Slicer Adjustable",
+    "description": "Adjustable mandoline slicer with 5 blades, handguard, and dishwasher-safe components.",
+    "price": 44.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567961",
+    "name": "Pizza Stone Cordierite",
+    "description": "14-inch cordierite pizza stone for crispy crust, oven and grill safe up to 500°C.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567962",
+    "name": "Dutch Oven 5.5 Quart",
+    "description": "Enameled cast iron dutch oven, 5.5qt, oven-safe to 260°C, with loop handles.",
+    "price": 89.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567963",
+    "name": "Stand Mixer 5.5L",
+    "description": "5.5L tilt-head stand mixer with 10 speed settings, dough hook, whisk, and flat beater.",
+    "price": 349.0
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567964",
+    "name": "Bread Machine",
+    "description": "2lb programmable bread machine with 19 settings, gluten-free mode, and fruit nut dispenser.",
+    "price": 99.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567965",
+    "name": "Waffle Maker Belgian",
+    "description": "Belgian waffle maker with non-stick plates, 5 browning levels, and ready-to-cook indicator.",
+    "price": 44.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567966",
+    "name": "Crepe Pan 28cm",
+    "description": "Non-stick crepe pan 28cm with low edge, induction compatible, and comfortable handle.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567967",
+    "name": "Mortar and Pestle Granite",
+    "description": "2-cup granite mortar and pestle with unpolished interior for maximum grinding efficiency.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567968",
+    "name": "Spice Rack Rotating",
+    "description": "Countertop rotating spice rack with 20 glass jars, funnel, and labels included.",
+    "price": 39.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567969",
+    "name": "Knife Block Set 15-piece",
+    "description": "15-piece knife block set with German steel blades, full tang, and natural wood block.",
+    "price": 149.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567970",
+    "name": "Stainless Mixing Bowls Set",
+    "description": "Set of 6 stainless steel mixing bowls with lids, non-slip base, and measurement markings.",
+    "price": 44.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567971",
+    "name": "Silicone Baking Mats 3-Pack",
+    "description": "3-pack non-stick silicone baking mats with measurements guide, dishwasher-safe.",
+    "price": 19.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567972",
+    "name": "Rolling Pin French Tapered",
+    "description": "18-inch French tapered rolling pin in solid maple with natural finish and smooth surface.",
+    "price": 22.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567973",
+    "name": "Salad Spinner Large",
+    "description": "5L salad spinner with pump mechanism, non-slip base, and compact foldable handle.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567974",
+    "name": "Vegetable Spiralizer",
+    "description": "7-blade vegetable spiralizer with suction cup base for zucchini noodles and veggie pasta.",
+    "price": 24.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567975",
+    "name": "Citrus Juicer Electric",
+    "description": "Electric citrus juicer with two cone sizes, reverse function, pulp filter, and spout.",
+    "price": 39.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567976",
+    "name": "Toaster 4-Slice",
+    "description": "4-slice wide-slot toaster with 7 browning levels, bagel and defrost modes, and crumb tray.",
+    "price": 49.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567977",
+    "name": "Rice Cooker Fuzzy Logic 1.8L",
+    "description": "1.8L fuzzy logic rice cooker with 10 settings, keep-warm, steam basket, and non-stick bowl.",
+    "price": 79.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567978",
+    "name": "Slow Cooker Programmable",
+    "description": "6-quart programmable slow cooker with locking lid, auto keep-warm, and removable crock.",
+    "price": 59.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567979",
+    "name": "Food Processor 7-Cup",
+    "description": "7-cup food processor with 5 blades and discs, 2-speed, pulse function, and BPA-free bowl.",
+    "price": 99.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567980",
+    "name": "Immersion Blender 800W",
+    "description": "800W hand immersion blender with 9 speeds, turbo mode, detachable shaft, and whisk attachment.",
+    "price": 49.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567981",
+    "name": "Sandwich Maker Press",
+    "description": "Compact sandwich and panini press with non-stick plates, indicator lights, and 750W power.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567982",
+    "name": "Egg Cooker 7-Egg",
+    "description": "Electric 7-egg cooker with hard/soft/poached modes, omelet tray, and auto shutoff.",
+    "price": 24.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567983",
+    "name": "Chopsticks Reusable Set",
+    "description": "Set of 5 pairs of reusable stainless steel chopsticks with ergonomic square body.",
+    "price": 14.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567984",
+    "name": "Bento Box Lunch Set",
+    "description": "4-compartment bento lunch box with insulated bag, cutlery set, and leak-proof seal.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567985",
+    "name": "Thermos Flask 500ml",
+    "description": "500ml vacuum-insulated thermos keeping drinks hot 12h or cold 24h with leak-proof lid.",
+    "price": 27.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567986",
+    "name": "Collapsible Silicone Cup",
+    "description": "BPA-free collapsible silicone cup for travel and outdoor use, dishwasher safe.",
+    "price": 11.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567987",
+    "name": "Reusable Straws Steel",
+    "description": "Set of 8 stainless steel reusable straws with cleaning brushes and travel case.",
+    "price": 12.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567988",
+    "name": "French Press 1L",
+    "description": "1L double-wall stainless steel French press coffee maker with 4-level filtration system.",
+    "price": 39.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567989",
+    "name": "Pour Over Coffee Set",
+    "description": "Pour over coffee dripper set with gooseneck kettle, glass server, filters, and stand.",
+    "price": 79.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567990",
+    "name": "Cold Brew Coffee Maker",
+    "description": "2L cold brew coffee maker with fine-mesh filter, airtight lid, and borosilicate glass pitcher.",
+    "price": 34.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567991",
+    "name": "Matcha Whisk Set",
+    "description": "Traditional bamboo matcha whisk set with chasen, chashaku, bowl, and tea scoop.",
+    "price": 29.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567992",
+    "name": "Tea Infuser Loose Leaf",
+    "description": "Stainless steel loose leaf tea infuser with extra-fine mesh, drip tray, and silicone handle.",
+    "price": 11.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567993",
+    "name": "Siphon Coffee Maker",
+    "description": "5-cup glass siphon coffee maker with alcohol burner, filter cloth, and tabletop stand.",
+    "price": 79.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567994",
+    "name": "Cocktail Smoker Kit",
+    "description": "Cocktail and food smoker kit with 4 wood chip flavors, torch, and carrying case.",
+    "price": 59.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567995",
+    "name": "Cheese Board Serving Set",
+    "description": "Acacia wood cheese board with 4 stainless steel knives, slate labels, and chalk.",
+    "price": 44.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567996",
+    "name": "Raclette Grill 8-Person",
+    "description": "8-person electric raclette grill with non-stick top plate and individual pans.",
+    "price": 89.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567997",
+    "name": "Fondue Set 6-Person",
+    "description": "6-person stainless steel fondue set with ceramic pot, alcohol burner, and 6 colour forks.",
+    "price": 59.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567998",
+    "name": "Mandoline Waffle Cutter",
+    "description": "Professional waffle/crinkle blade insert for mandoline slicers, stainless steel.",
+    "price": 18.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567999",
+    "name": "Cooking Thermometer Instant",
+    "description": "Instant-read meat thermometer with 2-second readout, backlit display, and foldable probe.",
+    "price": 19.99
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234568000",
+    "name": "BBQ Grill Tool Set 20-piece",
+    "description": "20-piece stainless steel BBQ grill tool set with spatula, tongs, brushes, and carry case.",
+    "price": 49.99
+  }
+]
