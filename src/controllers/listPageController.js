@@ -7,10 +7,19 @@ export const listPageController = async (request, reply) => {
   const listOfProducts = JSON.parse(
     await readFile("./storage/products.json", "utf-8"),
   );
-  console.log(listOfProducts);
-  const { id, name, description, price } = listOfProducts;
 
-  const html = eta.render("base", { listOfProducts, name, description, price });
+  const page = parseInt(request.query.page ?? 1);
+  const pageSize = 10;
+
+  const pageLimit = Math.ceil(listOfProducts.length / pageSize);
+
+  const tenItens = listOfProducts.slice(pageSize * (page - 1), page * pageSize);
+
+  const html = eta.render("base", {
+    listOfProducts: tenItens,
+    page,
+    pageLimit,
+  });
 
   reply.header("content-type", "text/html");
   return reply.send(html);

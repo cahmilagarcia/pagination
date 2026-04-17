@@ -6,26 +6,33 @@
   <title>Products</title>
 </head>
 <body>
-<form method="get" action="/list">
 
  
 
   <ul> 
 
-    <%it.listOfProducts.forEach((product)=>{%>
+    <%it.listOfProducts.forEach((product, index)=>{%>
       
       
       <li>
-       <div>NAME: <%= product.name %></div>
+        <div>INDEX: <%= index %></div>
+        <div>NAME: <%= product.name %></div>
         <div>DESCRIPTION: <%=product.description%></div>
         <div>PRICE: <%=product.price%></div>
       </li>
       <% }) %>
     
-    
-    
+    <div>
+    <a href="/list?page=<%=it.page - 1%>"><button <%=it.page === 1 ? "disabled" : ""%> >Prev</button></a>
+    </div>
+    <div>
+    <a href="/list?page=<%=it.page + 1%>"><button <%=it.page === it.pageLimit ? "disabled" : ""%>>Next</button></a>
+    </div>
+
+
   </ul>
 
-</form>
+
+
 </body>
 </html>
